@@ -1,2 +1,14 @@
 # selenium-java-ai-ecomm-tests
-AI-powered Selenium Java  automation framework for testing the ShopLab e-commerce application using Selenium WebDriver, Maven, TestNG, and Github Copilot
+
+Selenium Java automation project for Amazon using Maven and TestNG.
+
+## Run the test
+
+Install Chrome/Chromium, then run:
+
+```bash
+mvn test
+```
+
+If Chrome is installed outside the standard location, set `CHROME_BIN` to its
+executable path before running Maven.
